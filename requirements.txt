@@ -1,4 +1,0 @@
-torch
-streamlit
-numpy
-pillow
