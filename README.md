@@ -230,7 +230,7 @@ Open the local URL displayed in the terminal.
 Default URL:
 
     http://localhost:8501
-
+https://realfakeimagedetector-hhvddmu9xkbpfcednpxba7.streamlit.app/
 ### Step 7: Upload an Image
 
 Upload a JPG, JPEG, or PNG image.
