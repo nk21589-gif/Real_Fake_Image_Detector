@@ -46,12 +46,11 @@ The application:
 |---|---|
 | Language | Python |
 | Deep Learning | PyTorch |
-| Model | Custom CNN |
+| Model | CNN |
 | Image Processing | Pillow |
 | Numerical Processing | NumPy |
 | Frontend | Streamlit |
 | Optimizer | Adam |
-| Loss Function | BCEWithLogitsLoss |
 | Model Artifact | model.pth |
 
 ## Dataset
@@ -193,11 +192,11 @@ Normalization:
 
 ### Step 2: Create Virtual Environment
 
-    python -m venv .venv
+    py -3.12 -m venv .venv
 
 Activate on Windows:
 
-    .venv\Scripts\activate
+    .\.venv\Scripts\Activate.ps1
 
 ### Step 3: Install Dependencies
 
